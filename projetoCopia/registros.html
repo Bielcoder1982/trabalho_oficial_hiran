@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registros - Registra.io</title>
+    <link rel="stylesheet" href="registros.css">
+    <script src="script.js"></script>
+
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo"><a href="index_home.html" target="_self">Registra<span>.io</span></a></div>
+        <nav>
+            <ul>
+                <li><a href="index_home.html" target="_self">Home</a></li>
+                <li><a href="index_home.html" target="_self">Sobre</a></li>
+                <li><a href="contato.html" target="_self">Contato</a></li>
+                <li><a href="usuarios_listar.html">Admin</a></li>
+                <li><a href="criar_registro.html" target="_self">Criar registro</a></li>
+            </ul>
+        </nav>
+        <button class="login-btn">Conta ➜</button>
+    </header>
+
+    <hr class="divider">
+
+    <main>
+        <section class="registros-section">
+            <h2>Seus Registros</h2>
+
+            <div class="filter-bar">
+                <input type="text" placeholder="Pesquisar">
+                <select>
+                    <option>Ordenar por Filtros</option>
+                    <option>Mais antigo</option>
+                    <option>Mais novo</option>
+                    <option>Categoria</option>
+                    <option>Data</option>
+                    <option>Id</option>
+                </select>
+                <div class="actions">
+                    <button class="btn criar"><a class="link" href="criar_registro.html" target="_self">Criar registro</a></button>
+                    <button class="btn gerar">Gerar relatório</button>
+                </div>
+            </div>
+
+            <div class="lista-registros">
+
+                <div class="registro">
+                    <input type="checkbox">
+                    <span class="id">01</span>
+                    <span class="titulo">Bagunça no balcão do pacote</span>
+                    <span class="categoria">Organização</span>
+                    <span class="data">04 / 08 / 2025</span>
+                    <div class="icons">
+                        <img src="https://img.icons8.com/ios-filled/30/00C853/visible.png" alt="Ver">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/edit.png" alt="Editar">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/trash.png" alt="Excluir">
+                    </div>
+                </div>
+
+                <div class="registro">
+                    <input type="checkbox">
+                    <span class="id">02</span>
+                    <span class="titulo">Lustre Nitrolux com defeito de fábrica</span>
+                    <span class="categoria">Defeito</span>
+                    <span class="data">11 / 09 / 2025</span>
+                    <div class="icons">
+                        <img src="https://img.icons8.com/ios-filled/30/00C853/visible.png" alt="Ver">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/edit.png" alt="Editar">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/trash.png" alt="Excluir">
+                    </div>
+                </div>
+
+                <div class="registro">
+                    <input type="checkbox">
+                    <span class="id">03</span>
+                    <span class="titulo">Pintura dos embutidos de MR 111 PT/BR</span>
+                    <span class="categoria">Restauração</span>
+                    <span class="data">07 / 10 / 2025</span>
+                    <div class="icons">
+                        <img src="https://img.icons8.com/ios-filled/30/00C853/visible.png" alt="Ver">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/edit.png" alt="Editar">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/trash.png" alt="Excluir">
+                    </div>
+                </div>
+
+                <div class="registro">
+                    <input type="checkbox">
+                    <span class="id">04</span>
+                    <span class="titulo">Observação do pedido das Luminárias públicas</span>
+                    <span class="categoria">Pedido de Venda</span>
+                    <span class="data">10 / 11 / 2025</span>
+                    <div class="icons">
+                        <img src="https://img.icons8.com/ios-filled/30/00C853/visible.png" alt="Ver">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/edit.png" alt="Editar">
+                        <img src="https://img.icons8.com/ios-filled/30/000000/trash.png" alt="Excluir">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Quantum Sistemas - Todos os direitos reservados - 2025</p>
+    </footer>
+</body>
+</html>

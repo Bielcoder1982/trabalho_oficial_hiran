@@ -1,0 +1,109 @@
+/* ====== Container Principal ====== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ====== Título ====== */
+.titulo {
+    font-size: 28px;
+    color: #232323;
+    margin-bottom: 25px;
+}
+
+/* ====== Botões ====== */
+.botoes {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 25px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Botão Voltar */
+.voltar {
+    background-color: #6c757d;
+    color: white;
+}
+
+/* Botão Gravar */
+.gravar {
+    background-color: #198754;
+    color: white;
+}
+
+/* ====== Formulário ====== */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.formulario label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d1d1;
+    background-color: #f1f3f5;
+    font-size: 14px;
+}
+
+/* Estilo dos inputs ao focar */
+.formulario input:focus,
+.formulario select:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 4px rgba(13, 110, 253, 0.4);
+}
+
+/* ====== Responsividade ====== */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .titulo {
+        font-size: 22px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+}

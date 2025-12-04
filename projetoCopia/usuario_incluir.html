@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registraio - Incluir usuário</title>
+    <link rel="stylesheet" href="usuario_incluir.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="titulo">Usuário Incluir</h1>
+
+        <div class="botoes">
+            <button class="btn voltar"><a href="usuarios_listar.html">Voltar</a></button>
+            <button class="btn gravar">Gravar</button>
+        </div>
+
+        <form class="formulario">
+
+            <label for="id">ID</label>
+            <input type="text" id="id" placeholder="" readonly>
+
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Digite o nome completo">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Digite o e-mail">
+
+            <label for="login">Login</label>
+            <input type="text" id="login" placeholder="Digite o login">
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" placeholder="Digite a senha">
+
+            <label for="perfil">Perfil de Acesso</label>
+            <select id="perfil">
+                <option value="">Selecione...</option>
+                <option value="Administrador">Administrador</option>
+                <option value="Usuário">Usuário</option>
+		<option value="Visitante">Visitante</option>
+            </select>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registraio - Editar usuário</title>
+    <link rel="stylesheet" href="editar_usuario.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h2 class="titulo">Usuário Editar</h2>
+
+        <div class="botoes">
+            <button class="btn voltar"><a href="usuarios_listar.html">Voltar</a></button>
+            <button class="btn gravar">Gravar</button>
+        </div>
+
+        <form class="formulario">
+
+            <label>ID</label>
+            <input type="text" value="1" readonly>
+
+            <label>Nome completo</label>
+            <input type="text" value="Gabriel da Silva">
+
+            <label>E-mail</label>
+            <input type="email" value="bielsilvac@example.com">
+
+            <label>Login</label>
+            <input type="text" value="bielsc">
+
+            <label>Senha</label>
+            <input type="password" value="de1a10">
+
+            <label for="perfil">Perfil de Acesso</label>
+            <select id="perfil">
+                <option value="">Selecione...</option>
+                <option value="Administrador">Administrador</option>
+                <option value="Usuário">Usuário</option>
+		<option value="Visitante">Visitante</option>
+            </select>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

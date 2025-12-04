@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Registro - Registra.io</title>
+    <link rel="stylesheet" href="criar_registro.css">
+</head>
+<body>
+    <!-- -- Cabeçalho -- -->
+    <header>
+        <div class="logo"><a href="index_home.html" target="_self">Registra<span>.io</span></a></div>
+        <nav>
+            <ul>
+                <li><a href="index_home.html" target="_self">Home</a></li>
+                <li><a href="index_home.html" target="_self">Sobre</a></li>
+                <li><a href="contato.html" target="_self">Contato</a></li>
+                <li><a href="registros.html" target="_self">Registros</a></li>
+            </ul>
+        </nav>
+        <button class="login-btn">Conta ➜</button>
+    </header>
+
+    <hr class="divider">
+
+    <!-- -- CONTEÚDO PRINCIPAL -- -->
+    <main>
+        <section class="titulo">
+            <h2>Criação de Registros</h2>
+            <button class="btn-registros"><a class="link" href="registros.html" target="_self">Voltar</a></button>
+        </section>
+
+        <section class="formulario">
+            <div class="form-container">
+                <h3>Novo registro</h3>
+
+                <form>
+                    <label>Imagem</label>
+                    <input type="file" accept="image/*">
+
+                    <label>Título</label>
+                    <input type="text" placeholder="Digite o título">
+
+                    <div class="linha">
+                        <div class="campo">
+                            <label>Nome</label>
+                            <input type="text" placeholder="Digite o nome">
+                        </div>
+                        <div class="campo">
+                            <label>Vendedor</label>
+                            <input type="text" placeholder="Digite o vendedor">
+                        </div>
+                    </div>
+
+                    <div class="linha">
+                        <div class="campo">
+                            <label>Categoria</label>
+                            <input type="text" placeholder="Digite a categoria">
+                        </div>
+                        <div class="campo">
+                            <label>Tipo de pedido</label>
+                            <input type="text" placeholder="Digite o tipo de pedido">
+                        </div>
+                    </div>
+
+                    <div class="linha">
+                        <div class="campo">
+                            <label>N° do pedido</label>
+                            <input type="text" placeholder="Digite o N° do pedido">
+                        </div>
+                        <div class="campo">
+                            <label>Data</label>
+                            <input type="text" placeholder="dd / mm / aa">
+                        </div>
+                    </div>
+
+                    <label>Resumo</label>
+                    <textarea placeholder="Digite um resumo sobre o que deseja registrar"></textarea>
+
+                    <button type="submit" class="btn-criar">CRIAR</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- -- RODAPÉ -- -->
+    <footer>
+        <p>© Quantum Sistemas - Todos os direitos reservados - 2025</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuários - Registra.io</title>
+    <link rel="stylesheet" href="usuarios_listar.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo"><a href="index_home.html" target="_self">Registra<span>.io</span></a></div>
+
+        <nav>
+            <ul>
+                <li><a href="index_home.html">Home</a></li>
+                <li><a href="index_home.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="registros.html">Registros</a></li>
+                <li><a href="usuarios_listar.html">Admin</a></li>
+            </ul>
+        </nav>
+
+        <button class="login-btn">Conta ➜</button>
+    </header>
+
+    <hr class="divider">
+
+    <!-- Conteúdo da Página -->
+    <main class="container">
+        <div class="conteudo-box">
+            <h2>Usuários Listar</h2>
+
+            <div class="btn-group">
+                <button class="btn incluir"><a href="usuario_incluir.html">Incluir</a></button>
+                <button class="btn editar"><a href="editar_usuario.html">Editar</a></button>
+                <button class="btn excluir">Excluir</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th class="check-col"></th>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Perfil</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>1</td>
+                        <td>Gabriel da Silva</td>
+                        <td>bielsilvac@example.com</td>
+                        <td>Administrador</td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>2</td>
+                        <td>Marcos Gonçalves</td>
+                        <td>sgtgoncalves@example.com</td>
+                        <td>Usuário</td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>3</td>
+                        <td>Francisco Diego</td>
+                        <td>Frandiego@example.com</td>
+                        <td>Usuário</td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>4</td>
+                        <td>Pedro Barbosa</td>
+                        <td>Pedrob@example.com</td>
+                        <td>Visitante</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© Quantum Sistemas - Todos os direitos reservados - 2025</p>
+    </footer>
+
+</body>
+</html>

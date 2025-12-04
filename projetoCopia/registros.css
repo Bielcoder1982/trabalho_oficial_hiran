@@ -1,0 +1,214 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #fff;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+    background-color: #ff6600;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.logo a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo span {
+    background-color: #fff;
+    color: #ff6600;
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ff6600;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+.login-btn {
+    background-color: #fff;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+}
+
+.login-btn:hover {
+    background-color: #ff6600;
+    color: #fff;
+}
+
+.divider {
+    border: none;
+    height: 6px;
+    background-color: #ff6600;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.30);
+}
+
+/* -- CONTEÚDO PRINCIPAL -- */
+main {
+    padding: 20px 40px;
+}
+
+.registros-section h2 {
+    color: #d9531e;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* -- BARRA DE FILTROS -- */
+.filter-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #e8e8e8;
+    padding: 10px;
+}
+
+.filter-bar input {
+    flex: 1;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.filter-bar select {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.actions {
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    border: none;
+    padding: 6px 15px;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn.criar {
+    background-color: #ff6600;
+    transition: 0.3s;
+}
+
+.btn.criar a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.btn.criar:hover {
+    background-color: #fff;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+}
+
+.btn.gerar {
+    background-color: #ff6600;
+    transition: 0.3s;
+}
+
+.btn.gerar:hover {
+    background-color: #fff;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+}
+
+/* -- LISTA DE REGISTROS -- */
+.lista-registros {
+    margin-top: 15px;
+}
+
+.registro {
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 2px solid #e5e5e5;
+}
+
+.registro input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.id {
+    width: 40px;
+    color: #555;
+    font-weight: bold;
+}
+
+.titulo {
+    flex: 1;
+}
+
+.data {
+    color: #555;
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+.categoria {
+    color: #555;
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+.icons img {
+    margin-left: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.icons img:hover {
+    transform: scale(1.1);
+}
+
+/* -- RODAPÉ -- */
+footer {
+    background: white;
+    text-align: center;
+    padding: 10px;
+    border-top: 6px solid #ff6600;
+    font-size: 12px;
+    color: #333;
+}
+
+

@@ -1,0 +1,200 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* -- Cabeçalho -- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #fff;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+    background-color: #ff6600;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.logo a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo span {
+    background-color: #fff;
+    color: #ff6600;
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ff6600;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+.login-btn {
+    background-color: #fff;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+}
+
+.login-btn:hover {
+    background-color: #ff6600;
+    color: #fff;
+}
+
+.divider {
+    border: none;
+    height: 6px;
+    background-color: #ff6600;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.30);
+}
+
+/* -- TÍTULO -- */
+.titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e8e8e8;
+    padding: 10px 40px;
+}
+
+.titulo h2 {
+    color: #333;
+    font-size: 18px;
+}
+
+.btn-registros {
+    background-color: #ff6600;
+    color: white;
+    border: 2px solid #ff6600;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-registros a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.btn-registros:hover {
+    background-color: #fff;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+}
+
+/* -- FORMULÁRIO -- */
+.formulario {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0 60px 0;
+}
+
+.form-container {
+    background-color: #ff6600;
+    padding: 25px 40px;
+    border-radius: 4px;
+    width: 420px;
+    color: white;
+}
+
+.form-container h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+input[type="text"],
+input[type="file"],
+textarea {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+.linha {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.campo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-criar {
+    background-color: white;
+    color: #ff6600;
+    border: none;
+    padding: 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-criar:hover {
+    background-color: #ffe0cc;
+}
+
+/* -- RODAPÉ -- */
+footer {
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+    border-top: 6px solid #ff6600;
+    font-size: 12px;
+    color: #333;
+}
